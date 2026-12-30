@@ -69,9 +69,8 @@ resolviendo incidencias de posventa. Ahí aprendí algo que me sirve en los dato
 el promedio general casi siempre esconde un grupo donde se está perdiendo dinero,
 y encontrarlo es cuestión de partir la información por el lado correcto.
 
-## Actividad
+---
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=stivcelio&show_icons=true&hide_border=true&theme=github_dark&hide=issues" alt="Estadísticas" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stivcelio&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Lenguajes" />
+  <i>Cada proyecto incluye cómo reproducirlo y qué decisiones se tomaron por el camino.</i>
 </p>
