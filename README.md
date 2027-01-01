@@ -167,14 +167,14 @@ un lakehouse y un despliegue con integración continua.
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" alt="Spark" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" alt="Airflow" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" /> </td>
-      <td align="center" width=110> <img height=55 src="https://cdn.simpleicons.org/dbt/FF694B" alt="dbt" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" alt="Kafka" /> </td>
       <td align="center" width=110> <img height=55 src="https://www.vectorlogo.zone/logos/databricks/databricks-icon.svg" alt="Databricks" /> </td>
     </tr>
     <tr>
       <td align="center">PySpark</td>
       <td align="center">Airflow</td>
       <td align="center">Docker</td>
-      <td align="center">dbt</td>
+      <td align="center">Kafka</td>
       <td align="center">Databricks</td>
     </tr>
   </table>
