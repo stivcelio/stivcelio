@@ -86,12 +86,7 @@ real, dejando la decisión en manos del analista.
 
 ---
 
-## Sobre mí
-
-Estudio Ingeniería de Sistemas en la UTP y trabajo como asesor de ventas en
-eCommerce, donde atiendo clientes y resuelvo incidencias de posventa. Ese
-contacto diario con los pedidos y los reclamos es lo que me llevó a interesarme
-por los datos.
-
-Cada proyecto que publico incluye cómo reproducirlo, las decisiones que tomé y
-qué no se puede concluir con esos datos.
+<p align="center">
+  <i>Cada proyecto incluye cómo reproducirlo, las decisiones que tomé<br>
+  y qué no se puede concluir con esos datos.</i>
+</p>
