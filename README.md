@@ -17,69 +17,50 @@
 
 ---
 
-## Qué hago
+## Proyectos
 
-Analizo datos para responder una pregunta que tenga consecuencias: si el
-resultado no cambia una decisión, el análisis no sirvió de nada.
+### Riesgo y precio en préstamos personales
 
-Lo que busco siempre es lo mismo, porque casi siempre está ahí: **el promedio
-general esconde un grupo donde se está perdiendo dinero.** Encontrarlo es
-cuestión de partir la información por el lado correcto y de descartar la
-explicación fácil antes de dar nada por bueno.
+**Pregunta:** ¿la tasa de interés de una plataforma de préstamos va acorde al
+riesgo de cada tipo de cliente?
 
----
+**Resultado:** analizando 38.577 préstamos reales, encontré que los destinados a
+financiar un negocio propio incumplen un **27 %** frente al 14 % del resto, y
+pagan prácticamente la misma tasa. Ese grupo devolvió un **0,48 %** sobre 22,5
+millones colocados, frente al 10,59 % del resto.
 
-## Lo que he analizado
+**Lo que comprobé antes de concluir:** la primera hipótesis era que esos
+préstamos ya recibían peores calificaciones de riesgo. Lo revisé calificación por
+calificación y el patrón se repetía en las **siete**, con tasas casi idénticas.
+Eso apunta a que el destino del préstamo aporta información que el modelo de
+scoring no está usando.
 
-### Un segmento de crédito que no cubría su propio riesgo
+**Para qué sirve:** da el orden de magnitud del ajuste de precio que necesitaría
+ese segmento, unos 10 puntos, que es la diferencia de pérdida sobre el capital
+colocado.
 
-**Pregunta:** ¿la tasa de interés que cobra una plataforma de préstamos compensa
-el riesgo que asume?
+→ [portafolio-analisis-datos](https://github.com/stivcelio/portafolio-analisis-datos) · *SQL · Python · pandas*
 
-**Lo que encontré:** en general sí, pero no en los préstamos pedidos para
-financiar un negocio propio. Incumplen un **27 %** frente al 14 % del resto, y
-pagan prácticamente la misma tasa. Ese segmento devolvió un **0,48 %** sobre 22,5
-millones colocados, mientras el resto devolvía 10,59 %.
+### Carga diaria de datos que cambian
 
-**La explicación que descarté:** lo lógico sería pensar que esos préstamos
-reciben peores calificaciones y que el sistema ya los penaliza. Lo comprobé
-calificación por calificación y no era así: el patrón se repite en las **siete**,
-con tasas idénticas. Eso significa que el destino del dinero lleva información de
-riesgo que el modelo de scoring no está usando.
+**Pregunta:** ¿cómo cargar cada día un archivo que crece, sin duplicar filas y
+sin perder las correcciones que hace el origen?
 
-**Qué decisión permite tomar:** ajustar el precio de ese segmento unos **10
-puntos**, que es la diferencia real de pérdida sobre el capital colocado. No
-cerrarlo: el problema no es prestar a negocios, es cobrarles como si no lo fueran.
+**Resultado:** un pipeline incremental que se puede ejecutar las veces que sea
+sin alterar el resultado, y que registra qué pasó en cada ejecución.
 
-→ [portafolio-analisis-datos](https://github.com/stivcelio/portafolio-analisis-datos) · *SQL, Python, pandas*
+**Lo que aprendí por el camino:** al medir los 10.047 días de la serie vi que la
+mayor variación diaria fue una caída del **47,47 %** en abril de 2020. No era un
+dato corrupto, era el desplome real del petróleo en la pandemia. Un umbral del
+tipo "más de 15 % es error" habría descartado el dato más relevante de la serie.
 
-### Cuándo una anomalía es un error y cuándo es la realidad
+**Para qué sirve:** las validaciones quedaron en dos niveles. Bloquean solo lo
+imposible, como un precio negativo, y avisan cuando algo es raro pero puede ser
+real, dejando la decisión en manos del analista.
 
-**Pregunta:** ¿cómo cargo cada día un archivo que crece, sin duplicar datos ni
-perder las correcciones que hace el origen?
-
-**Lo que encontré:** que la respuesta obvia estaba mal. Medí los 10.047 días de
-la serie del petróleo y la mayor variación diaria fue una caída del **47,47 %**
-el 21 de abril de 2020. No era un dato corrupto: era el desplome real durante la
-pandemia. Una regla del tipo "más de 15 % es imposible" habría borrado el dato
-más importante de la serie.
-
-**Qué decisión permite tomar:** separar las validaciones en dos niveles. Bloquear
-solo lo imposible, como un precio negativo. Avisar, sin decidir por el analista,
-cuando algo es raro pero puede ser real. Los umbrales salen de medir los datos,
-no de estimarlos.
-
-→ [py_data_analytics](https://github.com/stivcelio/py_data_analytics) · *Python, SQL, DuckDB, pytest*
+→ [py_data_analytics](https://github.com/stivcelio/py_data_analytics) · *Python · SQL · DuckDB · pytest*
 
 ---
-
-## Cómo trabajo
-
-- **Reproducible.** Se clona, se ejecutan dos comandos y salen las mismas cifras.
-- **Con los límites escritos.** Lo que los datos no permiten afirmar va
-  documentado con el mismo detalle que los hallazgos.
-- **Probado.** Las pruebas verifican situaciones reales, no funciones sueltas.
-  En el último proyecto encontraron un fallo que yo ya había dado por resuelto.
 
 ## Herramientas
 
@@ -103,15 +84,14 @@ no de estimarlos.
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-## De dónde vengo
-
-Trabajo como asesor de ventas en eCommerce: atiendo clientes, cierro ventas y
-resuelvo incidencias de posventa. De ahí viene mi forma de mirar los datos. Ver
-todos los días qué producto genera reclamos y cuál no me enseñó que el dato
-agregado casi nunca cuenta toda la historia.
-
 ---
 
-<p align="center">
-  <i>Cada proyecto incluye cómo reproducirlo, qué decidí por el camino y qué no se puede concluir con esos datos.</i>
-</p>
+## Sobre mí
+
+Estudio Ingeniería de Sistemas en la UTP y trabajo como asesor de ventas en
+eCommerce, donde atiendo clientes y resuelvo incidencias de posventa. Ese
+contacto diario con los pedidos y los reclamos es lo que me llevó a interesarme
+por los datos.
+
+Cada proyecto que publico incluye cómo reproducirlo, las decisiones que tomé y
+qué no se puede concluir con esos datos.
