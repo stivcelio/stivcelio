@@ -58,7 +58,7 @@ Ingeniería de Sistemas e Informática · 8.º ciclo
 ## 🛠️ Aptitudes principales
 
 - **Análisis de datos** 📊 con SQL y Python (pandas)
-- **Modelado y consultas** 🗄️ en PostgreSQL, MySQL, SQL Server y DuckDB
+- **Modelado y consultas** 🗄️ en PostgreSQL, MySQL y SQL Server
 - **Pipelines de datos** 🔄 con carga incremental, validaciones y registro de ejecuciones
 - **Visualización** 📈 con Power BI y matplotlib
 - **Pruebas automatizadas** ✅ con pytest sobre procesos de datos
@@ -116,22 +116,18 @@ un lakehouse y un despliegue con integración continua.
   <table>
     <thead>
       <tr>
-        <th colspan="5">Bases de datos</th>
+        <th colspan="3">Bases de datos</th>
       </tr>
     </thead>
     <tr>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" /> </td>
-      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" /> </td>
-      <td align="center" width=110> <img height=55 src="https://cdn.simpleicons.org/duckdb/FFF000" alt="DuckDB" /> </td>
     </tr>
     <tr>
       <td align="center">PostgreSQL</td>
       <td align="center">MySQL</td>
       <td align="center">SQL Server</td>
-      <td align="center">SQLite</td>
-      <td align="center">DuckDB</td>
     </tr>
   </table>
 
