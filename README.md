@@ -124,7 +124,7 @@ un lakehouse y un despliegue con integración continua.
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" /> </td>
-      <td align="center" width=110> <img height=55 src="https://duckdb.org/images/logo-dl/DuckDB_Logo-horizontal.svg" alt="DuckDB" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.simpleicons.org/duckdb/FFF000" alt="DuckDB" /> </td>
     </tr>
     <tr>
       <td align="center">PostgreSQL</td>
@@ -143,7 +143,7 @@ un lakehouse y un despliegue con integración continua.
     </thead>
     <tr>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" /> </td>
-      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.simpleicons.org/github/181717/white" alt="GitHub" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" alt="pytest" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" /> </td>
@@ -167,7 +167,7 @@ un lakehouse y un despliegue con integración continua.
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" alt="Spark" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" alt="Airflow" /> </td>
       <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" /> </td>
-      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dbt/dbt-original.svg" alt="dbt" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.simpleicons.org/dbt/FF694B" alt="dbt" /> </td>
       <td align="center" width=110> <img height=55 src="https://www.vectorlogo.zone/logos/databricks/databricks-icon.svg" alt="Databricks" /> </td>
     </tr>
     <tr>
