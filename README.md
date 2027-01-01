@@ -1,92 +1,209 @@
-<h1 align="center">Stiv Celio Inocente</h1>
+# 👋 ¡Hola! Soy Stiv Celio 👨‍💻
+
+<div align="center">
+    <img src="https://img.icons8.com/fluency/30/000000/database.png" />
+    <img src="https://img.icons8.com/fluency/30/000000/combo-chart.png" />
+    <img src="https://img.icons8.com/fluency/30/000000/data-configuration.png" />
+    <img src="https://img.icons8.com/fluency/30/000000/python.png" />
+</div>
+<br>
 
 <p align="center">
-  <b>Data Analytics</b> · SQL · Python · Power BI · Databricks<br>
-  Ingeniería de Sistemas, Universidad Tecnológica del Perú · Lima<br>
-  <i>En búsqueda de prácticas en análisis e ingeniería de datos</i>
+    <img src="https://komarev.com/ghpvc/?username=stivcelio&label=Visitas%20al%20perfil:&color=0A66C2&style=for-the-badge" alt="stivcelio" />
 </p>
 
+<h3 align="center">
+  Análisis e ingeniería de datos · Lima, Perú
+</h3>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/stiv-celio-inocente-34a220249/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:stivcelio10@gmail.com">
-    <img src="https://img.shields.io/badge/stivcelio10@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas+en+la+UTP;En+b%C3%BAsqueda+de+pr%C3%A1cticas+en+datos;SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+Databricks;Todos+mis+proyectos+son+reproducibles&font=Fira%20Code&center=true&width=480&height=45&color=0A66C2&vCenter=true&size=20" />
 </p>
 
----
+<div align="center">Contacto</div>
+<br>
 
-## Proyectos
+<p align="center">
+    <a href="https://www.linkedin.com/in/stiv-celio-inocente-34a220249/">
+        <img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    &nbsp;
+    <a href="mailto:stivcelio10@gmail.com">
+        <img src="https://img.shields.io/badge/gmail-d62828?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/stivcelio?tab=repositories">
+        <img src="https://img.shields.io/badge/proyectos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Proyectos" />
+    </a>
+</p>
+<br>
 
-### Riesgo y precio en préstamos personales
+<p align="center">
+    <img src="https://img.shields.io/badge/Enfoque-An%C3%A1lisis%20de%20datos-blue"/>
+    <img src="https://img.shields.io/badge/Aprendiendo-Ingenier%C3%ADa%20de%20datos-blue" />
+    <img src="https://img.shields.io/badge/Stack-SQL%2C%20Python-blue" />
+</p>
+<br>
 
-**Pregunta:** ¿la tasa de interés de una plataforma de préstamos va acorde al
-riesgo de cada tipo de cliente?
+<div align="center">
 
-**Resultado:** analizando 38.577 préstamos reales, encontré que los destinados a
-financiar un negocio propio incumplen un **27 %** frente al 14 % del resto, y
-pagan prácticamente la misma tasa. Ese grupo devolvió un **0,48 %** sobre 22,5
-millones colocados, frente al 10,59 % del resto.
+## 🎓📚 Formación
 
-**Lo que comprobé antes de concluir:** la primera hipótesis era que esos
-préstamos ya recibían peores calificaciones de riesgo. Lo revisé calificación por
-calificación y el patrón se repetía en las **siete**, con tasas casi idénticas.
-Eso apunta a que el destino del préstamo aporta información que el modelo de
-scoring no está usando.
+![](https://img.shields.io/badge/Universidad_Tecnol%C3%B3gica_del_Per%C3%BA-003D7C?style=for-the-badge&logo=googlescholar&logoColor=white)
 
-**Para qué sirve:** da el orden de magnitud del ajuste de precio que necesitaría
-ese segmento, unos 10 puntos, que es la diferencia de pérdida sobre el capital
-colocado.
+Ingeniería de Sistemas e Informática · 8.º ciclo
 
-→ [portafolio-analisis-datos](https://github.com/stivcelio/portafolio-analisis-datos) · *SQL · Python · pandas*
+</div>
 
-### Carga diaria de datos que cambian
+## 🛠️ Aptitudes principales
 
-**Pregunta:** ¿cómo cargar cada día un archivo que crece, sin duplicar filas y
-sin perder las correcciones que hace el origen?
+- **Análisis de datos** 📊 con SQL y Python (pandas)
+- **Modelado y consultas** 🗄️ en PostgreSQL, MySQL, SQL Server y DuckDB
+- **Pipelines de datos** 🔄 con carga incremental, validaciones y registro de ejecuciones
+- **Visualización** 📈 con Power BI y matplotlib
+- **Pruebas automatizadas** ✅ con pytest sobre procesos de datos
+- **Control de versiones** 🌿 con Git y GitHub
+- Documentación técnica con **diagramas** 🧭 y modelos de datos
 
-**Resultado:** un pipeline incremental que se puede ejecutar las veces que sea
-sin alterar el resultado, y que registra qué pasó en cada ejecución.
+## 🗣️ Idiomas
 
-**Lo que aprendí por el camino:** al medir los 10.047 días de la serie vi que la
-mayor variación diaria fue una caída del **47,47 %** en abril de 2020. No era un
-dato corrupto, era el desplome real del petróleo en la pandemia. Un umbral del
-tipo "más de 15 % es error" habría descartado el dato más relevante de la serie.
+- Español (Nativo) 🌎
+- Inglés (Intermedio) 🇬🇧
 
-**Para qué sirve:** las validaciones quedaron en dos niveles. Bloquean solo lo
-imposible, como un precio negativo, y avisan cuando algo es raro pero puede ser
-real, dejando la decisión en manos del analista.
+## 🚀 Extracto
 
-→ [py_data_analytics](https://github.com/stivcelio/py_data_analytics) · *Python · SQL · DuckDB · pytest*
+¡Hola! 👋 Soy Stiv Celio, estudiante de Ingeniería de Sistemas en la Universidad
+Tecnológica del Perú, y me dedico al análisis y la ingeniería de datos.
 
----
+Trabajo siempre con datos públicos reales, nunca simulados. Parto de una pregunta
+concreta, busco los datos que puedan responderla y documento tanto lo que
+encuentro como lo que esos datos no permiten afirmar.
 
-## Herramientas
+Cada proyecto que publico se puede reproducir: se clona, se ejecutan dos comandos
+y salen las mismas cifras. Incluyo las decisiones que tomé por el camino, los
+umbrales medidos sobre los propios datos y las pruebas que verifican que el
+proceso se comporta como espero.
 
-**Trabajo con esto**
+Ahora mismo estoy construyendo un recorrido de ingeniería de datos que va desde
+la carga diaria de un archivo hasta un agente que vigila el pipeline, pasando por
+un lakehouse y un despliegue con integración continua.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=amazondynamodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## 🚀 Habilidades técnicas
 
-**Aprendiendo ahora**
+<div align="center">
+  <table>
+    <thead>
+      <tr>
+        <th colspan="5">Lenguajes y análisis</th>
+      </tr>
+    </thead>
+    <tr>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" /> </td>
+    </tr>
+    <tr>
+      <td align="center">Python</td>
+      <td align="center">pandas</td>
+      <td align="center">NumPy</td>
+      <td align="center">Matplotlib</td>
+      <td align="center">Bash</td>
+    </tr>
+  </table>
 
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+  <table>
+    <thead>
+      <tr>
+        <th colspan="5">Bases de datos</th>
+      </tr>
+    </thead>
+    <tr>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" /> </td>
+      <td align="center" width=110> <img height=55 src="https://duckdb.org/images/logo-dl/DuckDB_Logo-horizontal.svg" alt="DuckDB" /> </td>
+    </tr>
+    <tr>
+      <td align="center">PostgreSQL</td>
+      <td align="center">MySQL</td>
+      <td align="center">SQL Server</td>
+      <td align="center">SQLite</td>
+      <td align="center">DuckDB</td>
+    </tr>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="5">Herramientas</th>
+      </tr>
+    </thead>
+    <tr>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" alt="pytest" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" /> </td>
+    </tr>
+    <tr>
+      <td align="center">Git</td>
+      <td align="center">GitHub</td>
+      <td align="center">VS Code</td>
+      <td align="center">pytest</td>
+      <td align="center">Jupyter</td>
+    </tr>
+  </table>
+
+  <table>
+    <thead>
+      <tr>
+        <th colspan="5">Aprendiendo ahora</th>
+      </tr>
+    </thead>
+    <tr>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" alt="Spark" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" alt="Airflow" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" /> </td>
+      <td align="center" width=110> <img height=55 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dbt/dbt-original.svg" alt="dbt" /> </td>
+      <td align="center" width=110> <img height=55 src="https://www.vectorlogo.zone/logos/databricks/databricks-icon.svg" alt="Databricks" /> </td>
+    </tr>
+    <tr>
+      <td align="center">PySpark</td>
+      <td align="center">Airflow</td>
+      <td align="center">Docker</td>
+      <td align="center">dbt</td>
+      <td align="center">Databricks</td>
+    </tr>
+  </table>
+</div>
+
+# 📌 Proyectos destacados
+
+## 1. Riesgo y precio en préstamos personales
+
+- **Pregunta:** ¿la tasa de interés de una plataforma de préstamos va acorde al riesgo de cada tipo de cliente?
+- **Descripción:** Analicé 38.577 préstamos reales de Lending Club concedidos entre 2007 y 2011. Construí el almacén en SQL, definí el criterio de qué cuenta como préstamo incumplido y crucé la morosidad contra la calificación de riesgo, el destino del préstamo, el plazo y el nivel de ingreso.
+- **Resultado:** los préstamos destinados a financiar un negocio propio incumplen un **27 %** frente al 14 % del resto, pagando prácticamente la misma tasa. Ese grupo devolvió un **0,48 %** sobre 22,5 millones colocados, frente al 10,59 % del resto.
+- **Lo que comprobé antes de concluir:** revisé si esos préstamos ya recibían peores calificaciones. El patrón se repetía en las **siete**, con tasas casi idénticas, lo que apunta a que el destino del préstamo aporta información que el modelo de scoring no está usando.
+- **Stack:** SQL · Python · pandas · matplotlib
+
+🔗 [portafolio-analisis-datos](https://github.com/stivcelio/portafolio-analisis-datos)
+
+## 2. Carga diaria de datos que cambian
+
+- **Pregunta:** ¿cómo cargar cada día un archivo que crece, sin duplicar filas y sin perder las correcciones que hace el origen?
+- **Descripción:** Pipeline de ingesta incremental sobre 10.047 días de precios del petróleo Brent. Usa marca de agua para procesar solo lo nuevo, una ventana de relectura que detecta correcciones del origen, y un registro que deja constancia de cada ejecución y cada anomalía.
+- **Resultado:** la carga se puede ejecutar las veces que sea sin alterar el resultado. La primera procesa 10.047 filas; la segunda, 6. Cubierto por **13 pruebas** automatizadas.
+- **Decisión técnica:** al medir la serie vi que la mayor variación diaria fue una caída del **47,47 %** en abril de 2020, que era real. Por eso las validaciones se separan en dos niveles: bloquean solo lo imposible y avisan cuando algo es raro pero puede ser cierto.
+- **Stack:** Python · SQL · DuckDB · pytest · Bash
+
+🔗 [py_data_analytics](https://github.com/stivcelio/py_data_analytics)
 
 ---
 
 <p align="center">
-  <i>Cada proyecto incluye cómo reproducirlo, las decisiones que tomé<br>
-  y qué no se puede concluir con esos datos.</i>
+  <i>Cada proyecto incluye cómo reproducirlo, las decisiones que tomé<br>y qué no se puede concluir con esos datos.</i>
 </p>
